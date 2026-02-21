@@ -1,0 +1,9 @@
+{
+  "sla_hours_by_priority": {
+    "low": 72,
+    "medium": 48,
+    "high": 24,
+    "urgent": 8
+  },
+  "note": "Breach if first_response_time_hours > sla_hours"
+}
